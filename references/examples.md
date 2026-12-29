@@ -57,3 +57,18 @@
 > "The best teams optimize for learning, not productivity."
 
 **Changes:** Direct claim. No rhetorical scaffolding.
+
+---
+
+## Example 6: Invented Interiority
+
+**Writer's notes:**
+> "Client approved draft 1 the same day. Checked the doc history: no comments past page 2."
+
+**Before:**
+> "The client approved the first draft the same day, which made me suspicious. Then I realized why. Nobody had read past page two."
+
+**After:**
+> "The client approved the first draft the same day. I checked the doc history, and nobody had commented past page two."
+
+**Changes:** Cut the suspicion and the staged realization. The notes contain neither. Kept what the writer did: checked the history.

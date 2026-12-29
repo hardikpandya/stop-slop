@@ -79,6 +79,21 @@ Giving inanimate things human verbs. Complaints don't "become" fixes. Bets don't
 
 **Instead:** Name the human. "The team fixed it that week" beats "the complaint becomes a fix." If no specific person fits, use "you" to put the reader in the seat.
 
+## Invented Interiority
+
+If you write as someone (a first-person post, a ghostwritten essay, an edit of their draft), the model adds thoughts, feelings and realizations the writer never gave it. It invents an inner beat so the story has drama. In first person this goes past style. The reader takes the line as something the writer felt.
+
+| Pattern | Problem |
+|---------|---------|
+| "which made me suspicious" | A feeling the writer never reported |
+| "I couldn't help but wonder" | Manufactured curiosity |
+| "Then I realized [X]." | Staged epiphany, set as a sentence of its own |
+| "That's when it hit me." | Same epiphany, with a drumroll |
+| "I'll admit I was nervous" | A confession nobody made |
+| "Part of me wanted to [X]" | Invented inner conflict |
+
+**Instead:** Keep the actions and causes the writer gave you. If they asked a question or checked something, say that. "I checked the doc history" beats "That made me suspicious." If the story needs a feeling and you don't have one, ask the writer.
+
 ## Narrator-from-a-Distance
 
 Floating above the scene instead of putting the reader in it.
